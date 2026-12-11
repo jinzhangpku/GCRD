@@ -10,6 +10,8 @@ Code and audit materials will be released upon publication.
 
 If you use Haar-RD or GCRD in your research, please cite the following paper.
 
+Download the citation as [BibTeX (.bib)](https://github.com/jinzhangpku/GCRD/raw/refs/heads/main/citations/GCRD.bib) or [RIS (.ris)](https://github.com/jinzhangpku/GCRD/raw/refs/heads/main/citations/GCRD.ris).
+
 ```bibtex
 @inproceedings{zhang2027training,
   author    = {Zhang, Jin},
