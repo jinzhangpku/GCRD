@@ -15,6 +15,7 @@ If you use Haar-RD or GCRD in your research, please cite the following paper.
   author    = {Zhang, Jin},
   title     = {Training-Free Exact-Budget {Haar}-Guided Allocation with Graph Conditioning for Two-Stage Image Compressive Sensing},
   booktitle = {Proceedings of the AAAI Conference on Artificial Intelligence},
-  year      = {2027}
+  year      = {2027},
+  note      = {To appear}
 }
 ```
